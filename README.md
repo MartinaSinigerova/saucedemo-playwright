@@ -1,62 +1,42 @@
-# SauceDemo UI Automation Tests
+# SauceDemo UI Automation
 
 UI automation testing project for the SauceDemo web application using Playwright and TypeScript.
 
-## 🛠 Technologies
+## Technologies
 
 - Playwright
 - TypeScript
 - Node.js
-- Playwright Test
-- Page Object Model (POM)
 - Git
 - GitHub
 - GitHub Actions
+- Page Object Model (POM)
 
-## 🌐 Application Under Test
-
-SauceDemo
-
-https://www.saucedemo.com/
-
-## 🧪 Test Coverage
+## Test Coverage
 
 ### Login
 - Login with valid credentials
 - Login with invalid credentials
-- Login with empty username
-- Login with empty password
+- Empty username validation
+- Empty password validation
 - SQL Injection attempt
-- XSS input validation
-- Login performance check
+- XSS attempt
+- Login performance
 
 ### Inventory
 - Verify inventory items
-- Verify product names
-- Verify product descriptions
-- Verify product prices
-- Verify product images
-- Verify Add to Cart buttons
 - Product sorting A-Z
 - Product sorting Z-A
-- Product sorting by price low to high
-- Product sorting by price high to low
+- Sort products by price
 - Header verification
 - Footer verification
-
-### Sidebar
-- All Items
-- About
-- Logout
-- Reset App State
 
 ### Products
 - Add product to cart
 - Remove product from cart
 - Open product details
-- Add product from product details
-- Remove product from product details
-- Back to Products
+- Add/remove product from product details
+- Back to products
 
 ### Shopping Cart
 - Remove product
@@ -64,20 +44,31 @@ https://www.saucedemo.com/
 - Checkout
 
 ### Checkout
+- Form validation
 - Cancel checkout
-- Required First Name validation
-- Required Last Name validation
-- Required Postal Code validation
-- Continue to checkout step two
 - Complete checkout
 - Back Home
-- PDF order download
+- Generate PDF order
 
-## 🏗 Project Structure
+### Sidebar
+- All Items
+- About
+- Logout
+- Reset App State
+
+## Project Structure
 
 ```text
-pages/
-tests/
-utils/
-test-data/
-playwright.config.ts
+saucedemo-playwright/
+│
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+├── pages/
+├── tests/
+├── utils/
+├── test-data/
+├── playwright.config.ts
+├── package.json
+├── tsconfig.json
+└── README.md
